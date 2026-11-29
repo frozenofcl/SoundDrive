@@ -24,7 +24,7 @@ A Windows desktop audio enhancement console built in Rust with `eframe` / `egui`
 
 ## Project Structure
 
-```text
+```text 
 ├── .cargo/config.toml   # Static CRT (+crt-static) for standalone Windows distribution
 ├── .github/workflows/
 │   └── release.yml      # GitHub Actions Windows installer & release workflow
