@@ -1,0 +1,7 @@
+/target
+*.pdb
+*.log
+*.png
+!SoundDrive.png
+.DS_Store
+Thumbs.db

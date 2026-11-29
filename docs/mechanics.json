@@ -1,0 +1,199 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "num_bands",
+      "group": "equalizer",
+      "value": 10,
+      "unit": "bands",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_gain_min",
+      "group": "equalizer",
+      "value": -12.0,
+      "unit": "dB",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_gain_max",
+      "group": "equalizer",
+      "value": 12.0,
+      "unit": "dB",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "filter_q",
+      "group": "equalizer",
+      "value": 1.0,
+      "unit": "Q",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "eq_band_1_cf",
+      "group": "equalizer",
+      "value": 62.5,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_2_cf",
+      "group": "equalizer",
+      "value": 121.5,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_3_cf",
+      "group": "equalizer",
+      "value": 225.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_4_cf",
+      "group": "equalizer",
+      "value": 416.5,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_5_cf",
+      "group": "equalizer",
+      "value": 770.5,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_6_cf",
+      "group": "equalizer",
+      "value": 1425.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_7_cf",
+      "group": "equalizer",
+      "value": 2645.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_8_cf",
+      "group": "equalizer",
+      "value": 4895.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_9_cf",
+      "group": "equalizer",
+      "value": 9060.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "eq_band_10_cf",
+      "group": "equalizer",
+      "value": 13885.0,
+      "unit": "Hz",
+      "source": "function 0x140013630"
+    },
+    {
+      "name": "num_effects",
+      "group": "effects",
+      "value": 5,
+      "unit": "effects",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "effect_clarity_max",
+      "group": "effects",
+      "value": 10.0,
+      "unit": "level",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "effect_ambience_max",
+      "group": "effects",
+      "value": 10.0,
+      "unit": "level",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "effect_surround_max",
+      "group": "effects",
+      "value": 10.0,
+      "unit": "level",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "effect_dynamic_boost_max",
+      "group": "effects",
+      "value": 10.0,
+      "unit": "level",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "effect_bass_boost_max",
+      "group": "effects",
+      "value": 10.0,
+      "unit": "level",
+      "source": "function 0x1400039e0"
+    },
+    {
+      "name": "max_user_presets",
+      "group": "presets",
+      "value": 120,
+      "unit": "presets",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "default_preset",
+      "group": "presets",
+      "value": "General",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "master_gain",
+      "group": "audio",
+      "value": 0.0,
+      "unit": "dB",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "normalization",
+      "group": "audio",
+      "value": 0.0,
+      "unit": "ratio",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "balance",
+      "group": "audio",
+      "value": 0.0,
+      "unit": "ratio",
+      "source": "function 0x14004dd60"
+    },
+    {
+      "name": "power_state",
+      "group": "power",
+      "value": true,
+      "source": "function 0x14002e690"
+    },
+    {
+      "name": "window_width",
+      "group": "display",
+      "value": 420.0,
+      "unit": "px",
+      "estimated": true
+    },
+    {
+      "name": "window_height",
+      "group": "display",
+      "value": 680.0,
+      "unit": "px",
+      "estimated": true
+    }
+  ]
+}
