@@ -25,15 +25,26 @@ A Windows desktop audio enhancement console built in Rust with `eframe` / `egui`
 ## Project Structure
 
 ```text
+├── .cargo/config.toml   # Static CRT (+crt-static) for standalone Windows distribution
+├── .github/workflows/
+│   └── release.yml      # GitHub Actions Windows installer & release workflow
 ├── Cargo.toml
+├── build.rs             # Embeds SoundDrive.ico and Windows exe metadata
+├── assets/
+│   └── SoundDrive.ico   # Multi-resolution Windows app & installer icon
 ├── docs/
 │   ├── MECHANICS.md
 │   └── mechanics.json
+├── installer/
+│   └── SoundDrive.iss   # Inno Setup 6 Windows installer script
+├── scripts/
+│   └── build-installer.ps1 # Builds SoundDrive-Setup-<version>-x64.exe into dist/
 └── src/
     ├── main.rs          # CLI (--screenshot) & eframe entry point
     ├── app.rs           # Application state, titlebar, device & preset decks
     ├── dsp.rs           # Parametric EQ math, spectrum & stereo meter simulation
     ├── presets.rs       # Factory presets, validation, JSON import/export & persistence
+    ├── tray.rs          # Windows system tray icon & menu integration
     └── ui/
         ├── mod.rs
         ├── theme.rs     # Color palette, layout metrics & style configuration
@@ -51,6 +62,16 @@ cargo test
 cargo clippy -- -D warnings
 cargo run --release
 ```
+
+### Build Windows Installer
+
+Requires [Inno Setup 6](https://jrsoftware.org/isinfo.php) (`winget install --id JRSoftware.InnoSetup -e`):
+
+```powershell
+./scripts/build-installer.ps1
+```
+
+This generates `dist/SoundDrive-Setup-<version>-x64.exe` (Start Menu & optional Desktop shortcuts, optional launch-on-startup, and standard Windows uninstaller). Pushing a `v*` tag triggers [release.yml](.github/workflows/release.yml) to build and publish both the installer and portable `.exe` on GitHub Releases.
 
 To capture a headless screenshot of the rendered UI:
 

@@ -2,6 +2,8 @@
 name = "sounddrive"
 version = "1.2.16"
 edition = "2021"
+description = "SoundDrive Audio Enhancement Console"
+build = "build.rs"
 
 [[bin]]
 name = "SoundDrive"
@@ -18,3 +20,6 @@ tray-icon = "0.23"
 [target.'cfg(target_os = "windows")'.dependencies]
 raw-window-handle = "0.6"
 windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
